@@ -1,6 +1,6 @@
 # prio.
 
-Par quelle tâche commencer. En ligne sur **https://prio.getget.space** (anciennement aoidt). L'ancienne version (Vue 2 + Vue Material) est gardée dans la branche `ancienne-version`.
+Classer des tâches par priorité. En ligne sur **https://prio.getget.space** (anciennement aoidt). L'ancienne version (Vue 2 + Vue Material) est gardée dans la branche `ancienne-version`.
 
 Chaque tâche a une importance (1 à 5), une durée en heures et une échéance. L'indice IDT les classe :
 

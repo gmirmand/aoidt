@@ -2,7 +2,7 @@
   "id": "/",
   "name": "prio.",
   "short_name": "prio.",
-  "description": "Par quelle tâche commencer.",
+  "description": "Classer des tâches par priorité.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
