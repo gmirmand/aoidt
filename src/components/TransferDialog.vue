@@ -47,7 +47,7 @@ async function send() {
   <dialog ref="dlg" class="dlg" aria-labelledby="tr-title" @close="emit('close')" @click.self="emit('close')">
     <div class="box">
       <h2 id="tr-title">Autre appareil</h2>
-      <p class="muted">Ouvre ce lien sur l’autre appareil : tes {{ state.tasks.length }} tâches s’y ajoutent. Il ne passe par aucun serveur.</p>
+      <p class="muted">Ouvre ce lien sur l’autre appareil : {{ state.tasks.length > 1 ? `tes ${state.tasks.length} tâches s’y ajoutent` : 'ta tâche s’y ajoute' }}. Il ne passe par aucun serveur.</p>
       <div v-if="qr" class="qr">
         <svg :viewBox="`-2 -2 ${qr.n + 4} ${qr.n + 4}`" shape-rendering="crispEdges" role="img" aria-label="QR code du lien"><rect x="-2" y="-2" :width="qr.n + 4" :height="qr.n + 4" fill="#fff" /><path :d="qr.d" fill="#0d0c11" /></svg>
       </div>
