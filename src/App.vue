@@ -116,7 +116,17 @@ onMounted(async () => {
 </template>
 
 <style scoped>
-.wrap { position: relative; z-index: 1; text-shadow: 0 1px 16px rgb(13 12 17 / .6); max-width: 760px; margin: 0 auto; padding: max(36px, calc(env(safe-area-inset-top) + 16px)) max(28px, env(safe-area-inset-right)) calc(96px + env(safe-area-inset-bottom)) max(28px, env(safe-area-inset-left)); display: grid; gap: 44px; }
+.wrap {
+  position: relative;
+  z-index: 1;
+  text-shadow: 0 1px 16px rgb(13 12 17 / .6);
+  max-width: 760px;
+  margin: 0 auto;
+  padding: max(36px, calc(var(--heure) + 16px)) max(28px, env(safe-area-inset-right))
+    calc(96px + env(safe-area-inset-bottom)) max(28px, env(safe-area-inset-left));
+  display: grid;
+  gap: 44px;
+}
 .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .mark { width: max-content; font: 800 72px/1 'Funnel Display', 'Funnel Sans', system-ui, sans-serif; letter-spacing: -.035em; text-decoration: none; animation: rise .8s var(--out) both; }
 .other { color: var(--soft); animation: fade .8s .3s both; }

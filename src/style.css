@@ -17,6 +17,9 @@
   --danger: #ff9b9b;
   --out: cubic-bezier(.25, 1, .5, 1);
   --spring: cubic-bezier(.3, 1.55, .5, 1);
+  /* Épinglé sur iPhone, iOS floute environ 30 px sous l'heure (bug WebKit 301994).
+     Un quart de plus que la zone de l'heure ; zéro dans un navigateur. */
+  --heure: calc(1.25 * env(safe-area-inset-top, 0px));
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
