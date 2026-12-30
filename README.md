@@ -28,4 +28,4 @@ npm run build      # vérifie les types puis construit dans dist/
 npm run deploy     # Cloudflare Pages, projet getget-prio
 ```
 
-Vue 3 + Vite + TypeScript. La lampe à lave est le moteur commun de getget.space, chargé depuis https://getget.space/lampe.js (couleurs et forme tirées du nom « prio »). Les icônes se refont avec `python3 outils/icones.py` (Playwright, Pillow).
+Vue 3 + Vite + TypeScript. La lampe à lave est le moteur commun de getget.space, chargé depuis https://getget.space/lampe.js (couleurs et forme tirées du nom « prio »). Les icônes se refont depuis le dépôt getget.space, avec `python3 commun/icones.py prio <aoidt>/public`.
